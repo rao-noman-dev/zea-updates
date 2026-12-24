@@ -2,11 +2,11 @@
     "schemaVersion":  1,
     "packageName":  "com.raomuhammadnoman.zea",
     "channel":  "stable",
-    "versionCode":  129,
-    "versionName":  "1.0.129",
-    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/129/zyro-129.apk",
-    "sha256":  "14057e503268e19e61ea4c27e18e04f6286e30607cf7d60063fd53fd82c84692",
-    "fileSizeBytes":  16008085,
-    "publishedAt":  "2026-10-21T05:53:22Z",
-    "releaseNotes":  "New protection foundations in this release. Permanent app restrictions (Phase 3) let an administrator block an exact Android package name with a real PIN; only verified Device Owner native hide or suspension counts as active, restrictions survive reboot and updates, and WhatsApp, YouTube, Zyro and critical system packages are always exempt. Explicit-content DNS protection adds opt-in Cloudflare Families and CleanBrowsing Family DNS-over-TLS presets with PIN-gated activation, readable Android Private DNS state, release and repair paths, plus a content-rules register for local explicit-domain block/allow requests and SafeSearch/YouTube Restricted Mode guidance, with clear on-screen limits where Android cannot enforce custom rules or inspect browser DoH, VPN DNS and in-app content. YouTube Shorts controls (best effort, Accessibility-based) navigate away from recognized Shorts screens. This release also fixes the special Play Store hide/unhide writer so it is no longer refused by the app blocklist, and makes Device Owner release sweep a stale special-control journal so owner removal cannot be blocked by an abandoned transaction."
+    "versionCode":  130,
+    "versionName":  "1.0.130",
+    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/130/zyro-130.apk",
+    "sha256":  "a923b77e441daabe070286be8c63130a66c05285d9d67c7a5e067ad3e3655419",
+    "fileSizeBytes":  16455137,
+    "publishedAt":  "2026-12-24T11:18:23Z",
+    "releaseNotes":  "Version 1.0.130 fixes App Drawer and bulk operation synchronization: Bulk Hide, Bulk Timed Hide and Bulk Unhide now update visible grids live alongside the progress counter and synchronize Managed Home immediately; batch cancel/retire and Emergency Unhide All trigger full Managed Home reloads; pre-unlock cache poisoning is blocked with ACTION_USER_UNLOCKED recovery and drawer-open drift catch-up; unhidden apps trigger a safe package-scoped launcher sync nudge; and the Interrupted Batch dialog uses a responsive scrollable layout so all actions remain clearly visible."
 }
