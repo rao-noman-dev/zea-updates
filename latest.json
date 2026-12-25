@@ -2,11 +2,11 @@
     "schemaVersion":  1,
     "packageName":  "com.raomuhammadnoman.zea",
     "channel":  "stable",
-    "versionCode":  131,
-    "versionName":  "1.0.131",
-    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/131/zyro-131.apk",
-    "sha256":  "7ed7925444474d9368be7967685b2485416a481aa74fa62e503e50b663ce618c",
+    "versionCode":  132,
+    "versionName":  "1.0.132",
+    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/132/zyro-132.apk",
+    "sha256":  "172c8cf896715282c5ec122699fcfaf563f40005a99bb98e3e4a2a08f9c7d255",
     "fileSizeBytes":  16471521,
-    "publishedAt":  "2026-12-25T06:06:23Z",
-    "releaseNotes":  "Version 1.0.131 fixes dynamic activity-alias launcher detection (e.g. LinkedIn, SIM Toolkit), preserves hidden-package launcher manageability via MATCH_UNINSTALLED_PACKAGES, refreshes discovery cache on unhide, aligns bulk preflight/execution for mixed OS-restricted batches, and prevents BatchRecoveryWorker self-race duplicate notifications. Also highlights OS Restricted cards in subtle crimson across All Apps and App Details, restores full-width Dashboard command input with inline voice \u0026 angled send arrow, and moves Secret Six-Tap Gateway directly onto the Manage button."
+    "publishedAt":  "2026-12-25T08:16:29Z",
+    "releaseNotes":  "Version 1.0.132 resolves interrupted-batch Resume/Cancel/Abandon recovery (settling mid-unhide OS_REQUESTED targets before global reconcile, repairing mid-unhide Cancel back to prior protected mode, persisting verified NoOps in Abandon, preventing worker race while the dialog is open, improving dialog spacing/localization, and clearing notification 9074) and adds an 8-second auto-dismiss timer for the Apps Hub Undo banner."
 }
