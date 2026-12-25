@@ -2,11 +2,11 @@
     "schemaVersion":  1,
     "packageName":  "com.raomuhammadnoman.zea",
     "channel":  "stable",
-    "versionCode":  132,
-    "versionName":  "1.0.132",
-    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/132/zyro-132.apk",
-    "sha256":  "172c8cf896715282c5ec122699fcfaf563f40005a99bb98e3e4a2a08f9c7d255",
-    "fileSizeBytes":  16471521,
-    "publishedAt":  "2026-12-25T08:16:29Z",
-    "releaseNotes":  "Version 1.0.132 resolves interrupted-batch Resume/Cancel/Abandon recovery (settling mid-unhide OS_REQUESTED targets before global reconcile, repairing mid-unhide Cancel back to prior protected mode, persisting verified NoOps in Abandon, preventing worker race while the dialog is open, improving dialog spacing/localization, and clearing notification 9074) and adds an 8-second auto-dismiss timer for the Apps Hub Undo banner."
+    "versionCode":  133,
+    "versionName":  "1.0.133",
+    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/133/zyro-133.apk",
+    "sha256":  "2afee6ad2819b9d4aafab740f7de8a832e7e79b3d6fd1889b60d4e159316e9aa",
+    "fileSizeBytes":  16733665,
+    "publishedAt":  "2026-12-25T11:15:31Z",
+    "releaseNotes":  "Zyro v1.0.133 Premium Launcher Enhancements: App Folders, Smart Drawer Categories, Advanced Icon \u0026 Grid Customization, Launcher Gestures, Native Android Widget Host, Privacy-Strict Notification Badges, and Unified Launcher Settings."
 }
