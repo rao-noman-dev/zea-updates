@@ -2,11 +2,11 @@
     "schemaVersion":  1,
     "packageName":  "com.raomuhammadnoman.zea",
     "channel":  "stable",
-    "versionCode":  130,
-    "versionName":  "1.0.130",
-    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/130/zyro-130.apk",
-    "sha256":  "a923b77e441daabe070286be8c63130a66c05285d9d67c7a5e067ad3e3655419",
-    "fileSizeBytes":  16455137,
-    "publishedAt":  "2026-12-24T11:18:23Z",
-    "releaseNotes":  "Version 1.0.130 fixes App Drawer and bulk operation synchronization: Bulk Hide, Bulk Timed Hide and Bulk Unhide now update visible grids live alongside the progress counter and synchronize Managed Home immediately; batch cancel/retire and Emergency Unhide All trigger full Managed Home reloads; pre-unlock cache poisoning is blocked with ACTION_USER_UNLOCKED recovery and drawer-open drift catch-up; unhidden apps trigger a safe package-scoped launcher sync nudge; and the Interrupted Batch dialog uses a responsive scrollable layout so all actions remain clearly visible."
+    "versionCode":  131,
+    "versionName":  "1.0.131",
+    "apkUrl":  "https://rao-noman-dev.github.io/zea-updates/releases/131/zyro-131.apk",
+    "sha256":  "7ed7925444474d9368be7967685b2485416a481aa74fa62e503e50b663ce618c",
+    "fileSizeBytes":  16471521,
+    "publishedAt":  "2026-12-25T06:06:23Z",
+    "releaseNotes":  "Version 1.0.131 fixes dynamic activity-alias launcher detection (e.g. LinkedIn, SIM Toolkit), preserves hidden-package launcher manageability via MATCH_UNINSTALLED_PACKAGES, refreshes discovery cache on unhide, aligns bulk preflight/execution for mixed OS-restricted batches, and prevents BatchRecoveryWorker self-race duplicate notifications. Also highlights OS Restricted cards in subtle crimson across All Apps and App Details, restores full-width Dashboard command input with inline voice \u0026 angled send arrow, and moves Secret Six-Tap Gateway directly onto the Manage button."
 }
